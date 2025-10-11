@@ -167,7 +167,7 @@ While a more comprehensive rework and rebalancing of skills is planned for ICE i
 - Non-Elemental Boost:
   - Base Attack bonus increased to 10% (up from 5%).
   - > This reverts a nerf from IB.
-- Offensive Gaurd:
+- Offensive Guard:
   - Base Attack bonus increased to 6%/12%/20% (up from 5%/10%/15%).
 - Power Prolonger:
   - Dual Blades & Switch Axe duration bonus decreased to 1.15x/1.30x/1.40x (down from 1.3x/1.6x/2.0x).
